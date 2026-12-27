@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-030328-470A-YangCubicLeastCoefficientTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "56e5d9d11ceacf35497eabd9519c2cbc930a2441316f01e88b39f5343516341f",
+      "source": {
+        "revision": "1ebda90909ee3fa594e83505fc7bc5bdc453b3fa",
+        "path": "README.md",
+        "sha256": "58570315858dacdee2728b83f00890f1329534b3ecfcb5f421cbb2ffa4c635f9",
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines two through five and the offset on line twenty-seven, the first forty-three minima.",
+        "prior_credit": "Zhining Yang supplied the table and example in OEIS. Revision fourteen extends the data to forty-three entries. The short Magma illustration uses a class group bound under GRH."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $n$ from $1$ through $43$, $a(n)$ exists. Its values in order of increasing $n$, read across successive rows, are\n$$\\begin{gathered}\n3, 2, 17, 10, 8, 1, \\\\\n74, 58, 9, 88, 4, 28, \\\\\n25, 36, 16, 400, 49, 784, \\\\\n169, 196, 217, 1240, 4900, 1681, \\\\\n47128, 14392, 625, 1296, 844, 45889, \\\\\n99148, 21592, 15376, 31684, 21904, 289, \\\\\n11449, 196249, 7609, 21316, 3721, 167104, \\\\\n573049\n\\end{gathered}$$",
+          "title": "Least coefficients for the first forty-three integral point counts",
+          "value": "Verify the complete table of minima, including each point count and each exclusion below the recorded coefficient."
+        },
+        "zh": {
+          "statement": "对从 $1$ 到 $43$ 的每个整数 $n$，$a(n)$ 都存在。按 $n$ 从小到大的顺序逐行列出这些值如下。\n$$\\begin{gathered}\n3, 2, 17, 10, 8, 1, \\\\\n74, 58, 9, 88, 4, 28, \\\\\n25, 36, 16, 400, 49, 784, \\\\\n169, 196, 217, 1240, 4900, 1681, \\\\\n47128, 14392, 625, 1296, 844, 45889, \\\\\n99148, 21592, 15376, 31684, 21904, 289, \\\\\n11449, 196249, 7609, 21316, 3721, 167104, \\\\\n573049\n\\end{gathered}$$",
+          "title": "前四十三种整点数对应的最小系数",
+          "value": "核实整张表中每个系数对应的点数，并逐项排除更小的正系数。"
+        }
+      }
+    }
+  }
 }
