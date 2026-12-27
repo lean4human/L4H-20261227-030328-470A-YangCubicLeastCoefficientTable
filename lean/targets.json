@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "56e5d9d11ceacf35497eabd9519c2cbc930a2441316f01e88b39f5343516341f",
-      "source": {
-        "revision": "1ebda90909ee3fa594e83505fc7bc5bdc453b3fa",
-        "path": "README.md",
-        "sha256": "58570315858dacdee2728b83f00890f1329534b3ecfcb5f421cbb2ffa4c635f9",
-        "authors": [
-          "Zhining Yang"
-        ],
-        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines two through five and the offset on line twenty-seven, the first forty-three minima.",
-        "prior_credit": "Zhining Yang supplied the table and example in OEIS. Revision fourteen extends the data to forty-three entries. The short Magma illustration uses a class group bound under GRH."
-      },
       "reading": {
         "en": {
           "statement": "For every $n$ from $1$ through $43$, $a(n)$ exists. Its values in order of increasing $n$, read across successive rows, are\n$$\\begin{gathered}\n3, 2, 17, 10, 8, 1, \\\\\n74, 58, 9, 88, 4, 28, \\\\\n25, 36, 16, 400, 49, 784, \\\\\n169, 196, 217, 1240, 4900, 1681, \\\\\n47128, 14392, 625, 1296, 844, 45889, \\\\\n99148, 21592, 15376, 31684, 21904, 289, \\\\\n11449, 196249, 7609, 21316, 3721, 167104, \\\\\n573049\n\\end{gathered}$$",
@@ -35,7 +23,43 @@
           "title": "前四十三种整点数对应的最小系数",
           "value": "核实整张表中每个系数对应的点数，并逐项排除更小的正系数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first index is one and the last is forty-three. Negative abscissas and zero ordinates are allowed. The table gives no bound on the coordinates.",
+        "correspondence": {
+          "conclusion": "The embedded coefficient list gives the first forty-three exact minima by count.",
+          "correspondence": "The length and the literal list fix all entries in source order. Each valid list index produces a coefficient via optional lookup. Adding one converts that index to the source count. Equality of the solution predicate with finite set membership enforces completeness. The last universal condition excludes smaller positive coefficients.",
+          "definitions": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+          "hypotheses": "For a positive integer $k$, let\n$$P_k=\\{(x,y)\\in\\mathbb Z^2:y\\ge0,\\ y^2=x^3-kx+1\\}.$$\nCount distinct ordered pairs, including points with $y=0$. For an integer $n\\ge1$, write $a(n)$ for the least positive $k$ with exactly $n$ points in $P_k$, when such a $k$ exists.",
+          "reviewer": "site-review-XDQ-OzsyJjY3wh3zJmxsyJQH2sKqqq2zyM03QFYGrio",
+          "scope": "The first index is one and the last is forty-three. Negative abscissas and zero ordinates are allowed. The table gives no bound on the coordinates.",
+          "source_statement": "For every $n$ from $1$ through $43$, $a(n)$ exists. Its values in order of increasing $n$, read across successive rows, are\n$$\\begin{gathered}\n3, 2, 17, 10, 8, 1, \\\\\n74, 58, 9, 88, 4, 28, \\\\\n25, 36, 16, 400, 49, 784, \\\\\n169, 196, 217, 1240, 4900, 1681, \\\\\n47128, 14392, 625, 1296, 844, 45889, \\\\\n99148, 21592, 15376, 31684, 21904, 289, \\\\\n11449, 196249, 7609, 21316, 3721, 167104, \\\\\n573049\n\\end{gathered}$$"
+        },
+        "dependencies": "Integers, natural numbers, powers, primality, products, finite sets, cardinality, list indexing and order.",
+        "domains": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+        "evidence": {
+          "audit_sha256": "1bca2be6eb9ce079ef306c724dbcd6091b5f64e9a46a2be56619158ceb71f98f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3a23b4d2adf51f93c55ad385a0ccbb0af5d4d34d0a2bdb41e217c1f9485ababa"
+        },
+        "nonvacuity": "The literal list is nonempty. Its seventh value is 74, for which the source exhibits seven pairs. The target also requires exactness and minimality.",
+        "preparer": "site-publication-1ebda90909ee3fa594e83505fc7bc5bdc453b3fa",
+        "reviewer": "site-review-XDQ-OzsyJjY3wh3zJmxsyJQH2sKqqq2zyM03QFYGrio",
+        "source_sha256": "58570315858dacdee2728b83f00890f1329534b3ecfcb5f421cbb2ffa4c635f9",
+        "target_digest": "56e5d9d11ceacf35497eabd9519c2cbc930a2441316f01e88b39f5343516341f"
+      },
+      "source": {
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines two through five and the offset on line twenty-seven, the first forty-three minima.",
+        "path": "README.md",
+        "prior_credit": "Zhining Yang supplied the table and example in OEIS. Revision fourteen extends the data to forty-three entries. The short Magma illustration uses a class group bound under GRH.",
+        "revision": "1ebda90909ee3fa594e83505fc7bc5bdc453b3fa",
+        "sha256": "58570315858dacdee2728b83f00890f1329534b3ecfcb5f421cbb2ffa4c635f9"
+      },
+      "state": "ready",
+      "target_digest": "56e5d9d11ceacf35497eabd9519c2cbc930a2441316f01e88b39f5343516341f"
     }
   }
 }
