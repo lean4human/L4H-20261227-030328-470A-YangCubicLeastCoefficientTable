@@ -1,0 +1,147 @@
+{
+  "clauses": [
+    {
+      "excerpt": "integer solutions",
+      "id": "pairs",
+      "lean_fragment": "∃ S : Finset (ℤ × ℤ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly n integer solutions",
+      "id": "count",
+      "lean_fragment": "S.card = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly n integer solutions",
+      "id": "complete",
+      "lean_fragment": "∀ x y : ℤ, (x, y) ∈ S ↔",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "y >= 0",
+      "id": "ordinate",
+      "lean_fragment": "0 ≤ y",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "y^2 = x^3 - k*x + 1",
+      "id": "equation",
+      "lean_fragment": "y ^ 2 = x ^ 3 - (k : ℤ) * x + 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "positive integer k",
+      "id": "positive",
+      "lean_fragment": "0 < k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "has exactly n integer solutions",
+      "id": "attained",
+      "lean_fragment": "yangExactCount k n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "least positive integer k",
+      "id": "minimum",
+      "lean_fragment": "∀ j : ℕ, 0 < j → j < k → ¬ yangExactCount j n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) is the least positive integer k",
+      "id": "index",
+      "lean_fragment": "yangCoefficients[i]? = some k → yangFirstCount (i + 1) k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "573049",
+      "id": "size",
+      "lean_fragment": "yangCoefficients.length = 43",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3,2,17,10,8,1,74,58,9,88,4,28,25,36,16,400,49,784,169,196,217,1240,",
+      "id": "first",
+      "lean_fragment": "3,2,17,10,8,1,74,58,9,88,4,28,25,36,16,400,49,784,169,196,217,1240,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "4900,1681,47128,14392,625,1296,844,45889,99148,21592,15376,31684,",
+      "id": "middle",
+      "lean_fragment": "4900,1681,47128,14392,625,1296,844,45889,99148,21592,15376,31684,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "21904,289,11449,196249,7609,21316,3721,167104,573049",
+      "id": "last",
+      "lean_fragment": "21904,289,11449,196249,7609,21316,3721,167104,573049",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-1ebda90909ee3fa594e83505fc7bc5bdc453b3fa",
+  "reading": {
+    "en": {
+      "contribution": "Verify the complete table of minima, including each point count and each exclusion below the recorded coefficient.",
+      "credit": "Zhining Yang supplied the table and example in OEIS. Revision fourteen extends the data to forty-three entries. The short Magma illustration uses a class group bound under GRH.",
+      "motivation": "Yang’s example lists seven pairs for coefficient 74. Its position in the table also says that no smaller positive coefficient has just seven such pairs.",
+      "statement": "For every $n$ from $1$ through $43$, $a(n)$ exists. Its values in order of increasing $n$, read across successive rows, are\n$$\\begin{gathered}\n3, 2, 17, 10, 8, 1, \\\\\n74, 58, 9, 88, 4, 28, \\\\\n25, 36, 16, 400, 49, 784, \\\\\n169, 196, 217, 1240, 4900, 1681, \\\\\n47128, 14392, 625, 1296, 844, 45889, \\\\\n99148, 21592, 15376, 31684, 21904, 289, \\\\\n11449, 196249, 7609, 21316, 3721, 167104, \\\\\n573049\n\\end{gathered}$$",
+      "title": "Least coefficients for the first forty-three integral point counts"
+    },
+    "zh": {
+      "contribution": "核实整张表中每个系数对应的点数，并逐项排除更小的正系数。",
+      "credit": "Zhining Yang 在 OEIS 给出数表和例子，第十四版将数表扩至四十三项。随附的 Magma 示例使用广义黎曼猜想下的类群界。",
+      "motivation": "Yang 给出系数 74 对应的七个点。这个数列在第七位还意味着，所有更小的正系数都不能恰好给出七个点。",
+      "statement": "对从 $1$ 到 $43$ 的每个整数 $n$，$a(n)$ 都存在。按 $n$ 从小到大的顺序逐行列出这些值如下。\n$$\\begin{gathered}\n3, 2, 17, 10, 8, 1, \\\\\n74, 58, 9, 88, 4, 28, \\\\\n25, 36, 16, 400, 49, 784, \\\\\n169, 196, 217, 1240, 4900, 1681, \\\\\n47128, 14392, 625, 1296, 844, 45889, \\\\\n99148, 21592, 15376, 31684, 21904, 289, \\\\\n11449, 196249, 7609, 21316, 3721, 167104, \\\\\n573049\n\\end{gathered}$$",
+      "title": "前四十三种整点数对应的最小系数"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-030328-470A-YangCubicLeastCoefficientTable",
+  "review_scope": {
+    "boundary_cases": "The first index is one and the last is forty-three. Negative abscissas and zero ordinates are allowed. The table gives no bound on the coordinates.",
+    "correspondence": {
+      "conclusion": "The embedded coefficient list gives the first forty-three exact minima by count.",
+      "correspondence": "The length and the literal list fix all entries in source order. Each valid list index produces a coefficient via optional lookup. Adding one converts that index to the source count. Equality of the solution predicate with finite set membership enforces completeness. The last universal condition excludes smaller positive coefficients.",
+      "definitions": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+      "hypotheses": "For a positive integer $k$, let\n$$P_k=\\{(x,y)\\in\\mathbb Z^2:y\\ge0,\\ y^2=x^3-kx+1\\}.$$\nCount distinct ordered pairs, including points with $y=0$. For an integer $n\\ge1$, write $a(n)$ for the least positive $k$ with exactly $n$ points in $P_k$, when such a $k$ exists.",
+      "reviewer": "site-review-XDQ-OzsyJjY3wh3zJmxsyJQH2sKqqq2zyM03QFYGrio",
+      "scope": "The first index is one and the last is forty-three. Negative abscissas and zero ordinates are allowed. The table gives no bound on the coordinates.",
+      "source_statement": "For every $n$ from $1$ through $43$, $a(n)$ exists. Its values in order of increasing $n$, read across successive rows, are\n$$\\begin{gathered}\n3, 2, 17, 10, 8, 1, \\\\\n74, 58, 9, 88, 4, 28, \\\\\n25, 36, 16, 400, 49, 784, \\\\\n169, 196, 217, 1240, 4900, 1681, \\\\\n47128, 14392, 625, 1296, 844, 45889, \\\\\n99148, 21592, 15376, 31684, 21904, 289, \\\\\n11449, 196249, 7609, 21316, 3721, 167104, \\\\\n573049\n\\end{gathered}$$"
+    },
+    "dependencies": "Integers, natural numbers, powers, primality, products, finite sets, cardinality, list indexing and order.",
+    "domains": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+    "nonvacuity": "The literal list is nonempty. Its seventh value is 74, for which the source exhibits seven pairs. The target also requires exactness and minimality.",
+    "preparer": "site-publication-1ebda90909ee3fa594e83505fc7bc5bdc453b3fa",
+    "reviewer": "site-review-XDQ-OzsyJjY3wh3zJmxsyJQH2sKqqq2zyM03QFYGrio",
+    "source_sha256": "58570315858dacdee2728b83f00890f1329534b3ecfcb5f421cbb2ffa4c635f9",
+    "target_digest": "56e5d9d11ceacf35497eabd9519c2cbc930a2441316f01e88b39f5343516341f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhining Yang"
+    ],
+    "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines two through five and the offset on line twenty-seven, the first forty-three minima.",
+    "path": "README.md",
+    "prior_credit": "Zhining Yang supplied the table and example in OEIS. Revision fourteen extends the data to forty-three entries. The short Magma illustration uses a class group bound under GRH.",
+    "revision": "1ebda90909ee3fa594e83505fc7bc5bdc453b3fa",
+    "sha256": "58570315858dacdee2728b83f00890f1329534b3ecfcb5f421cbb2ffa4c635f9"
+  },
+  "source_digest": "58570315858dacdee2728b83f00890f1329534b3ecfcb5f421cbb2ffa4c635f9",
+  "sources": {
+    "README.md": {
+      "sha256": "58570315858dacdee2728b83f00890f1329534b3ecfcb5f421cbb2ffa4c635f9"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Finset.Card\nimport Mathlib.Data.Int.Basic\nimport Mathlib.Data.Nat.Prime.Defs\n\ndef yangExactCount (k n : ℕ) : Prop :=\n  ∃ S : Finset (ℤ × ℤ), S.card = n ∧\n    ∀ x y : ℤ, (x, y) ∈ S ↔ 0 ≤ y ∧ y ^ 2 = x ^ 3 - (k : ℤ) * x + 1\n\ndef yangFirstCount (n k : ℕ) : Prop :=\n  0 < k ∧ yangExactCount k n ∧\n    ∀ j : ℕ, 0 < j → j < k → ¬ yangExactCount j n\n\ndef yangCoefficients : List ℕ :=\n  [3,2,17,10,8,1,74,58,9,88,4,28,25,36,16,400,49,784,169,196,217,1240,4900,1681,47128,14392,625,1296,844,45889,99148,21592,15376,31684,21904,289,11449,196249,7609,21316,3721,167104,573049]\n\ndef wishpool_target_prop : Prop :=\n  yangCoefficients.length = 43 ∧\n    ∀ i k : ℕ, yangCoefficients[i]? = some k → yangFirstCount (i + 1) k\n",
+    "state": "preparing",
+    "target_digest": "56e5d9d11ceacf35497eabd9519c2cbc930a2441316f01e88b39f5343516341f"
+  },
+  "target_id": "proposition"
+}
